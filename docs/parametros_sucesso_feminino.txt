@@ -1,0 +1,16 @@
+--- CONFIGURAÇÕES DE SUCESSO TOTAL (REAL-TIME AUDIO TRANSLATOR) ---
+
+MODELO: gemini-3.1-flash-live-preview
+VOZ: Aoede (Feminina)
+API_VERSION: v1beta
+FREQ_SAIDA (OUTPUT_SAMPLE_RATE): 24.000 Hz
+TAMANHO_BLOCO (OUTPUT_BLOCKSIZE): 1200 (50ms)
+JITTER_BUFFER: 5 chunks (~0.8s a 1s de estoque)
+LOGICA_BUFFER: Histerese (Enche até 5, toca até 0)
+TAMANHO_PACOTE_ENVIO: 100ms (3200 bytes)
+SENSIBILIDADE_VAD: 200 RMS (Máxima)
+VAD_HANGTIME: 2.0s (Naturalidade)
+ESCUDO_ANTI_ECO: 1.0s (Trava após fala da IA)
+
+DATA: 22/04/2026
+ESTADO: Estável, latência baixa, sem aceleração e sem cortes.

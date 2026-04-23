@@ -1,0 +1,10 @@
+# Normalizar line endings para LF em todos os arquivos de texto
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.env text eol=lf
+
+# Binários — não tocar nos line endings
+*.zip binary
+*.onnx binary
